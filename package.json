@@ -1,0 +1,23 @@
+{
+  "name": "groundtruth",
+  "version": "1.0.0",
+  "description": "Did the money become a road?",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource-variable/sofia-sans": "^6.0.0",
+    "@fontsource-variable/sofia-sans-extra-condensed": "^6.0.0",
+    "esbuild": "^0.28.2",
+    "three": "^0.170.0"
+  },
+  "private": true,
+  "type": "module"
+}
