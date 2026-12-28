@@ -1,6 +1,6 @@
 # GroundTruth. Did the money become a road?
 
-**Live:** https://groundtruth-demo-three.vercel.app
+**Live:** https://groundtruth-ng.vercel.app
 
 ![A budget page being pulled off a plot of land](src/og.jpg)
 
